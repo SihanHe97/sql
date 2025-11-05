@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Safari/605.1.15" version="28.2.9">
+  <diagram name="第 1 页" id="MLOigXYhBGKcr6iCo9gO">
+    <mxGraphModel dx="830" dy="611" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="64_CvtPD6j7_X6eVGJ4T-2" value="customer_purchase" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="320" width="200" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="64_CvtPD6j7_X6eVGJ4T-7" value="&lt;div style=&quot;line-height: 150%;&quot;&gt;product_id&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;vendor_id&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;market_date&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;customer_id&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;quantity&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;cost_to_customer_per_qty&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;transaction_time&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="64_CvtPD6j7_X6eVGJ4T-2">
+          <mxGeometry y="20" width="200" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="64_CvtPD6j7_X6eVGJ4T-3" value="customer" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="140" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="64_CvtPD6j7_X6eVGJ4T-5" value="&lt;div style=&quot;line-height: 150%;&quot;&gt;customer_id&lt;div&gt;&lt;div&gt;customer_first_name&lt;/div&gt;&lt;div&gt;customer_last_name&lt;/div&gt;&lt;div&gt;customer_postal_code&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="64_CvtPD6j7_X6eVGJ4T-3">
+          <mxGeometry y="20" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="64_CvtPD6j7_X6eVGJ4T-4" value="market_date_info" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="280" width="200" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="64_CvtPD6j7_X6eVGJ4T-11" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="64_CvtPD6j7_X6eVGJ4T-7" target="64_CvtPD6j7_X6eVGJ4T-8">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="410" as="sourcePoint" />
+            <mxPoint x="390" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="64_CvtPD6j7_X6eVGJ4T-8" value="&lt;div style=&quot;line-height: 150%;&quot;&gt;market_date&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;market_day&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;market_week&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;market_year&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;market_start_time&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;market_end_time&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;special_notes&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;market_season&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;market_min_temp&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;market_max_temp&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;market_rain_flag&lt;/div&gt;&lt;div style=&quot;line-height: 150%;&quot;&gt;market_snow_flag&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="480" y="300" width="200" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="64_CvtPD6j7_X6eVGJ4T-12" value="&lt;span style=&quot;text-align: start; caret-color: rgb(71, 71, 71); color: rgb(71, 71, 71); font-family: sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;∞&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="390" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="64_CvtPD6j7_X6eVGJ4T-13" value="&lt;span style=&quot;text-align: start; caret-color: rgb(71, 71, 71); color: rgb(71, 71, 71); font-family: sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;1&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="440" y="385" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="64_CvtPD6j7_X6eVGJ4T-14" value="&lt;span style=&quot;text-align: start; caret-color: rgb(71, 71, 71); color: rgb(71, 71, 71); font-family: sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;∞&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="190" y="300" width="30" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="64_CvtPD6j7_X6eVGJ4T-15" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="64_CvtPD6j7_X6eVGJ4T-14" target="64_CvtPD6j7_X6eVGJ4T-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="220" y="320" as="sourcePoint" />
+            <mxPoint x="220" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="64_CvtPD6j7_X6eVGJ4T-16" value="&lt;span style=&quot;text-align: start; caret-color: rgb(71, 71, 71); color: rgb(71, 71, 71); font-family: sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;1&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="190" y="260" width="30" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
